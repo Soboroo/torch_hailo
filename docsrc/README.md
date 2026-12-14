@@ -68,12 +68,12 @@ The built site is attached to each run as the `github-pages` artifact. Download 
 
 ### Publishing to Pages
 
-The site is published at https://keti-project-aura.github.io/torch_hailo/. Pushes to `main` deploy it automatically.
+The site is published at https://soboroo.github.io/torch_hailo/. Pushes to `main` deploy it automatically.
 
 Deployment is gated by the `PAGES_ENABLED` repository variable. If this repository is ever made private again, note that **GitHub Free does not support Pages for private repositories**; the deploy job would fail, so turn it off until the plan supports it:
 
 ```bash
-gh variable set PAGES_ENABLED --body false --repo keti-project-aura/torch_hailo
+gh variable set PAGES_ENABLED --body false --repo Soboroo/torch_hailo
 ```
 
 To set Pages up on a fresh repository, enable it with the workflow as its source and then turn the variable on:

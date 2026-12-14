@@ -39,11 +39,11 @@ dev = ["ruff", "build", "twine"]
 docs = ["sphinx>=7.2", "pydata-sphinx-theme>=0.15"]
 
 [project.urls]
-Homepage = "https://github.com/keti-project-aura/torch_hailo"
-Documentation = "https://keti-project-aura.github.io/torch_hailo/"
-Repository = "https://github.com/keti-project-aura/torch_hailo"
-Issues = "https://github.com/keti-project-aura/torch_hailo/issues"
-Changelog = "https://github.com/keti-project-aura/torch_hailo/blob/main/CHANGELOG.md"
+Homepage = "https://github.com/Soboroo/torch_hailo"
+Documentation = "https://soboroo.github.io/torch_hailo/"
+Repository = "https://github.com/Soboroo/torch_hailo"
+Issues = "https://github.com/Soboroo/torch_hailo/issues"
+Changelog = "https://github.com/Soboroo/torch_hailo/blob/main/CHANGELOG.md"
 
 [tool.setuptools]
 # Package code only. Do not pull Hailo binaries in from the source tree.
