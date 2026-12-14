@@ -9,7 +9,7 @@ Compile a PyTorch model to a Hailo HEF with the [PyTorch 2 Export PTQ](https://d
 GitHub Pages includes a short tutorial path (quickstart → workflow → accuracy →
 quantization → device batching) after the install guide.
 
-- Published site (GitHub Pages): https://keti-project-aura.github.io/torch_hailo/
+- Published site (GitHub Pages): https://soboroo.github.io/torch_hailo/
 - Sources: [`docsrc/`](docsrc/) (same layout idea as [torch_tensorrt/docsrc](https://github.com/pytorch/TensorRT/tree/main/docsrc))
 
 Build locally:
