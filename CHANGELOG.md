@@ -6,6 +6,8 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-12-19
+
 ### Added
 
 - `HailoCompilerError` suggests next steps for common DFC parse failures
@@ -42,6 +44,9 @@ All notable changes to this project are documented here. The format follows
 
 ### Changed
 
+- Split the former `lower.py` implementation into DFC, ONNX, runtime, and
+  model-script modules. Public imports from `torch_hailo` and `torch_hailo.lower`
+  are unchanged.
 - Version checks read package metadata instead of importing the Hailo SDK, so
   importing it no longer creates log files in the working directory.
 

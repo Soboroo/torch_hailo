@@ -1,6 +1,6 @@
 name: release
 
-# Push a tag such as v0.1.0 to build the distributions, check them, and attach
+# Push a tag such as v0.2.0 to build the distributions, check them, and attach
 # them to a GitHub Release. Publishing to PyPI is not set up yet.
 
 on:

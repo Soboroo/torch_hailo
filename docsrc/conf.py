@@ -11,8 +11,8 @@ sys.path.insert(0, str(ROOT / "src"))
 project = "torch-hailo"
 copyright = "2026, torch-hailo contributors"
 author = "torch-hailo contributors"
-release = "0.1.0"
-version = "0.1"
+release = "0.2.0"
+version = "0.2"
 
 extensions = [
     "sphinx.ext.autodoc",

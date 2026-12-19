@@ -37,6 +37,7 @@ Lowering and runtime
 
 .. automodule:: torch_hailo.lower
    :members:
+   :imported-members:
    :no-undoc-members:
    :exclude-members: _DeviceSession
 
